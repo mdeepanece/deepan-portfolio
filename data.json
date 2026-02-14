@@ -1,0 +1,43 @@
+{
+  "basics": {
+    "name": "Deepan Mani",
+    "title": "Programmer & Software Design Expert",
+    "location": "Singapore",
+    "email": "mdeepanece@gmail.com",
+    "summary": "Highly skilled Programmer with 15 years in software design, development and integration. Advanced knowledge of Insurance Domain and CORE programming languages. Logical and professional with excellent problem-solving skills."
+  },
+  "skills": [
+    "Machine Learning & Deep Learning",
+    "Python, NumPy, Pandas",
+    "Amazon Web Services (AWS)",
+    "Agile/Scrum Methodology",
+    "Mainframe & AS400 Systems",
+    "COBOL DB2 & SQL"
+  ],
+  "certifications": [
+    "AWS Certified Cloud practitioner",
+    "PSM 1 – Professional Scrum Master",
+    "Python for Machine Learning & Data Science Masterclass",
+    "Complete Tensorflow 2 and Keras Deep Learning Bootcamp"
+  ],
+  "experience": [
+    {
+      "role": "Assistant Manager",
+      "company": "Etiqa Insurance - Singapore",
+      "duration": "05/2021 - Current",
+      "description": "Introduced process framework to avoid deployment dependencies problems. Implemented IFRS17 claim Project for core system and developed Business objects interacting between Front end and backend CORE systems."
+    },
+    {
+      "role": "Technical Lead",
+      "company": "Am Metlife - Malaysia",
+      "duration": "03/2018 - 05/2021",
+      "description": "Dedicated myself to reducing soft lock Production Issues from 700 to less than 20, improving operational efficiency. Delivered complex projects including Annual Statements and Sustainability for ILP/ULP Products."
+    },
+    {
+      "role": "Application Developer",
+      "company": "Great Eastern Life Insurance - Malaysia",
+      "duration": "09/2016 - 02/2018",
+      "description": "Developed complex Encryption and Decryption projects involving sensitive client information and CIMB Bank receipt upload processing."
+    }
+  ]
+}
