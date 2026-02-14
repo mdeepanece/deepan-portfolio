@@ -1,97 +1,183 @@
 /* Color Palette and Fonts */
 :root {
-    --primary-blue: #2563eb;
-    --dark-blue: #1e3a8a;
-    --light-blue: #eff6ff;
-    --text-main: #334155;
-    --text-light: #64748b;
+    --primary-color: #2563eb;
+    --primary-dark: #1e40af;
+    --text-main: #1e293b;
+    --text-secondary: #64748b;
     --bg-color: #f8fafc;
+    --card-bg: #ffffff;
+    --border-color: #e2e8f0;
+    --accent-bg: #eff6ff;
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
     background-color: var(--bg-color);
     color: var(--text-main);
     line-height: 1.6;
     margin: 0;
     padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 .container {
-    max-width: 800px;
+    max-width: 900px;
     margin: 0 auto;
-    padding: 40px 20px;
+    padding: 60px 20px;
 }
 
 /* Header Styling */
 .header {
+    margin-bottom: 60px;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
     text-align: center;
-    padding-bottom: 30px;
-    border-bottom: 2px solid var(--light-blue);
-    margin-bottom: 40px;
+}
+
+@media (min-width: 768px) {
+    .header-content {
+        flex-direction: row;
+        text-align: left;
+        align-items: flex-start;
+    }
+    
+    .profile-container {
+        flex-shrink: 0;
+    }
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.header-text {
+    flex: 1;
 }
 
 h1 {
-    color: var(--dark-blue);
-    margin-bottom: 5px;
+    color: var(--text-main);
+    margin: 0 0 8px 0;
     font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
 }
 
 h2 {
-    color: var(--primary-blue);
+    color: var(--primary-color);
+    font-size: 1.25rem;
     font-weight: 500;
-    margin-top: 0;
+    margin: 0 0 16px 0;
 }
 
 /* Contact Info Styling */
 .contact-info {
-    color: var(--text-light);
+    color: var(--text-secondary);
     margin-bottom: 20px;
     font-size: 0.95rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+@media (min-width: 768px) {
+    .contact-info {
+        justify-content: flex-start;
+    }
+}
+
+.contact-info span, .contact-info a {
+    display: inline-flex;
+    align-items: center;
 }
 
 .contact-info a {
-    color: var(--primary-blue);
+    color: var(--text-secondary);
     text-decoration: none;
-    transition: color 0.3s;
+    transition: color 0.2s;
+    border-bottom: 1px solid transparent;
 }
 
 .contact-info a:hover {
-    color: var(--dark-blue);
-    text-decoration: underline;
+    color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+}
+
+#summary {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    margin: 0;
+    max-width: 65ch;
 }
 
 /* Section Styling */
 section {
-    margin-bottom: 40px;
+    margin-bottom: 60px;
+}
+
+section h2 {
+    font-size: 1.5rem;
+    color: var(--text-main);
+    margin-bottom: 24px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--border-color);
+    display: inline-block;
+    padding-right: 20px;
 }
 
 /* Job Card Styling */
 .job-card {
-    background: white;
-    padding: 25px;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    margin-bottom: 20px;
-    border-left: 4px solid var(--primary-blue);
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    margin-bottom: 24px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid var(--border-color);
+}
+
+.job-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
 
 .job-card h3 {
-    margin-top: 0;
-    color: var(--dark-blue);
+    margin: 0 0 8px 0;
+    color: var(--text-main);
+    font-size: 1.15rem;
+    font-weight: 600;
 }
 
 .company-name {
-    color: var(--text-light);
-    font-weight: normal;
+    color: var(--text-secondary);
+    font-weight: 400;
 }
 
 .duration {
-    display: block;
-    font-size: 0.9em;
-    color: var(--primary-blue);
-    margin-bottom: 15px;
-    font-weight: bold;
+    display: inline-block;
+    font-size: 0.875rem;
+    color: var(--primary-color);
+    background-color: var(--accent-bg);
+    padding: 4px 12px;
+    border-radius: 9999px;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.job-card p {
+    color: var(--text-secondary);
+    margin: 0;
 }
 
 /* Tags List (Skills & Certifications) */
@@ -100,25 +186,32 @@ section {
     padding: 0;
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 12px;
 }
 
 .tags-list li {
-    background-color: var(--light-blue);
-    color: var(--dark-blue);
-    padding: 8px 15px;
-    border-radius: 20px;
-    font-size: 0.9rem;
+    background-color: var(--card-bg);
+    color: var(--text-main);
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.95rem;
     font-weight: 500;
-    border: 1px solid #dbeafe;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: all 0.2s;
+}
+
+.tags-list li:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
 }
 
 /* Light Animation */
 .fade-in {
-    animation: fadeIn 1.2s ease-in-out;
+    animation: fadeIn 0.8s ease-out;
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(15px); }
+    from { opacity: 0; transform: translateY(10px); }
     to { opacity: 1; transform: translateY(0); }
 }
